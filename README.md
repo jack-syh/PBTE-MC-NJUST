@@ -7,7 +7,7 @@ II. CODE
 A. Disclaimer
 
 Our code repository is open-source, free of charge, and provided "as is" without any warranty. It is developed in Python and has been uploaded to GitHub. The authors disclaim all liability for any damages arising from its use under any circumstances. Upon using this code to produce any publication or teaching material, please cite it as
-"Yaohua Shi, Yanhui Feng, Yingning Qiu, and Hao Wang, this paper (2025)"
+"Yaohua Shi, Yanhui Feng, Yingning Qiu, and Hao Wang, this paper (2025)."
 
 B. Structure
 
